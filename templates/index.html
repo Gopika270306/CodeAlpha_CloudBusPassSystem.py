@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Bus Pass System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Cloud Bus Pass System</h1>
+
+<form action="/apply" method="POST">
+
+<input type="text" name="name" placeholder="Enter Name" required>
+
+<input type="number" name="age" placeholder="Enter Age" required>
+
+<input type="text" name="source" placeholder="Source" required>
+
+<input type="text" name="destination" placeholder="Destination" required>
+
+<button type="submit">
+Apply Bus Pass
+</button>
+
+</form>
+
+<br>
+
+<a href="/view">
+<button>
+View Bus Passes
+</button>
+</a>
+
+</div>
+
+</body>
+</html>
